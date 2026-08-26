@@ -1,0 +1,32 @@
+{
+  "name": "agent-patterns-cookbook",
+  "version": "1.0.0",
+  "description": "Directly-usable prompt cards for agentic AI work in marketing, content, and agency — 18 curated patterns with copy-paste templates, failure-mode tables, and client-ready recipes. MIT.",
+  "private": false,
+  "license": "MIT",
+  "files": [
+    "README.md",
+    "COOKBOOK-INDEX.md",
+    "LICENSE",
+    "CONTRIBUTING.md",
+    "CARD-*.md"
+  ],
+  "keywords": [
+    "agentic",
+    "prompt-engineering",
+    "design-patterns",
+    "llm",
+    "marketing",
+    "agency",
+    "cookbook",
+    "ai-agents",
+    "multi-agent",
+    "rag",
+    "guardrails",
+    "evaluation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourhandle/agent-patterns-cookbook.git"
+  }
+}

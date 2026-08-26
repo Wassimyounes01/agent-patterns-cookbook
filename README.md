@@ -1,0 +1,59 @@
+# Agent Patterns Cookbook
+
+**Directly-usable prompt cards for agentic AI work — marketing, content, agency, ops.**
+
+21-chapter reference → 18 curated cards. Each card is a working prompt pattern you can copy into a brief,
+an AGENTS.md layer, or a client deliverable — not theory.
+
+## What's inside
+
+Every card follows the same 7-section shape:
+
+1. **What this pattern does** — one-sentence mechanic
+2. **When to use** — the decision triggers
+3. **The mechanism** — numbered steps that make it work
+4. **Canonical prompt template** — copy-paste block, variable slots marked
+5. **Failure modes** — table of how it breaks and the fix
+6. **Marketing/agency recipe** — 3-step client-ready workflow
+7. **Cross-chains** — which other cards to layer with it
+
+## Quick start
+
+```
+1. Pick a card by TASK SHAPE, not by name:
+   - dependency chain of artifacts      → CARD-01 (Prompt Chaining)
+   - triage many different asks         → CARD-02 (Routing)
+   - many independent pieces            → CARD-03 (Parallelization)
+   - client-critical deliverable        → CARD-04 + CARD-18 + CARD-19, in that order
+2. Compose 2–4 patterns, don't pick one.
+3. Drop the card's "Marketing/agency recipe" straight into a brief.
+```
+
+## The cards
+
+| # | Card | Pattern | One-liner |
+|---|------|---------|-----------|
+| 01 | [Prompt Chaining](CARD-01-prompt-chaining.md) | Prompt Chaining | Serial steps where each output feeds the next |
+| 02 | [Routing](CARD-02-routing.md) | Routing | Classify the ask, then dispatch to the right path |
+| 03 | [Parallelization](CARD-03-parallelization.md) | Parallelization | N self-contained branches + 1 fan-in merge |
+| 04 | [Reflection](CARD-04-Reflection.md) | Reflection | Critique → revise loop before delivery |
+| 05 | [Tool Use](CARD-05-Tool-Use-Function-Calling.md) | Tool Use | Ground answers in real tool output, not memory |
+| 06 | [Planning](CARD-06-planning.md) | Planning | Decompose first; execute against the plan |
+| 07 | [Multi-Agent](CARD-07-multi-agent-collaboration.md) | Multi-Agent | Specialist roles with explicit handoffs |
+| 08 | [Memory](CARD-08-memory-management.md) | Memory | Write what must survive; read it back before acting |
+| 09 | [Learning](CARD-09-learning-adaptation.md) | Learning & Adaptation | Feed outcomes back into the next prompt |
+| 10 | [MCP](CARD-10-model-context-protocol.md) | MCP | Standard tool/context wiring across harnesses |
+| 11 | [Goal Monitoring](CARD-11-goal-setting-monitoring.md) | Goal Setting & Monitoring | Testable goal clauses + a monitor that reports drift |
+| 12 | [Exception Handling](CARD-12-exception-handling-recovery.md) | Exception Handling | Detect → degrade → recover → escalate, in order |
+| 13 | [Human-in-the-Loop](CARD-13-human-in-the-loop.md) | Human-in-the-Loop | Named escalation points, not "ask the user" |
+| 14 | [RAG](CARD-14-knowledge-retrieval-rag.md) | Knowledge Retrieval | Retrieve the doc, cite the span, answer only from it |
+| 17 | [Reasoning](CARD-17-reasoning-techniques.md) | Reasoning Techniques | CoT / self-consistency when the step is the risk |
+| 18 | [Guardrails](CARD-18-guardrails-safety.md) | Guardrails & Safety | Constraints enforced around the model, not hoped for |
+| 19 | [Evaluation](CARD-19-evaluation-monitoring.md) | Evaluation & Monitoring | Eval set first; judge every change against it |
+| 20 | [Prioritization](CARD-20-prioritization.md) | Prioritization & Trade-offs | Rank the asks; execute in order; name the cuts |
+
+**Full index** with verification notes: [COOKBOOK-INDEX.md](COOKBOOK-INDEX.md)
+
+## License
+
+MIT (see [LICENSE](LICENSE)).
