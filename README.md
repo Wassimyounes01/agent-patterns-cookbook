@@ -1,9 +1,18 @@
 # Agent Patterns Cookbook
 
-**Directly-usable prompt cards for agentic AI work — marketing, content, agency, ops.**
+**18 reusable prompt cards for marketing, content and operations.** Pick a prompt card for the part of your work that keeps going wrong. Each card gives you wording to copy, an example to adapt and common mistakes to watch for.
 
-21-chapter reference → 18 curated cards. Each card is a working prompt pattern you can copy into a brief,
-an AGENTS.md layer, or a client deliverable — not theory.
+## How do you turn one interview into a reliable launch email?
+
+You need a launch email from an interview. Ask for three supported customer needs, turn those into a one-paragraph brief, then use that brief to write the email. If the draft promises a feature nobody mentioned, you can trace the claim back to the step that introduced it.
+
+- **Organize an inbox** — Use [Routing](CARD-02-routing.md) to separate simple status questions from requests for new creative work. Give each group its own response instructions.
+- **Review campaign copy** — Use [Reflection](CARD-04-Reflection.md) to score the first draft against the brief, identify a specific miss and rewrite it before review.
+
+> [!TIP]
+> Open [Prompt Chaining](CARD-01-prompt-chaining.md), copy the template and replace its placeholders with a short piece of your own source material.
+
+Each step means another request to your assistant. A single headline edit may need only one prompt.
 
 ## What's inside
 
