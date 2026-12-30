@@ -14,6 +14,18 @@ You need a launch email from an interview. Ask for three supported customer need
 
 Each step means another request to your assistant. A single headline edit may need only one prompt.
 
+## Build a visitor guide without losing a venue restriction
+
+One broad request for a visitor guide can bury a parking exception in a polished paragraph. A second prompt asking for a rewrite may lose it again.
+
+**Worked example** — Use the Parallelization card to split one venue brief into directions, parking and accessibility. Give each writer the same two-sentence limit and ask for one source detail. Merge the three answers under separate headings. If the brief says parking closes at six and the event ends at eight, the finished guide should highlight that two-hour gap.
+
+**What you gain** — Read each section against its source before merging. A parking correction then needs one focused rewrite and a final consistency check.
+
+**When to keep it simple** — For a short announcement, use a single prompt. The cards provide templates and you run the conversations.
+
+[Compare related tools](../../../genesis-suite/blob/codex/initial-release/TOOLS.md) · [Test against your current workflow](../../../genesis-suite/blob/codex/initial-release/WORKFLOWS.md)
+
 ## What's inside
 
 Every card follows the same 7-section shape:
